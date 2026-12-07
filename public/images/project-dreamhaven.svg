@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="55%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ADE80" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="warmGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="wallCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="640" height="400" fill="url(#sky)" />
+
+  <!-- Soft Clouds -->
+  <g fill="#FFFFFF" opacity="0.88">
+    <ellipse cx="115" cy="82" rx="48" ry="20" />
+    <ellipse cx="145" cy="74" rx="34" ry="22" />
+    <ellipse cx="90" cy="86" rx="28" ry="15" />
+    <ellipse cx="520" cy="72" rx="54" ry="20" />
+    <ellipse cx="490" cy="64" rx="32" ry="20" />
+    <ellipse cx="552" cy="78" rx="30" ry="15" />
+  </g>
+
+  <!-- Distant Trees -->
+  <g>
+    <circle cx="95" cy="285" r="46" fill="#16A34A" />
+    <circle cx="65" cy="300" r="35" fill="#15803D" />
+    <circle cx="130" cy="296" r="38" fill="#22C55E" />
+    <circle cx="545" cy="282" r="48" fill="#16A34A" />
+    <circle cx="578" cy="298" r="36" fill="#15803D" />
+    <circle cx="512" cy="298" r="34" fill="#22C55E" />
+  </g>
+
+  <!-- Ground & Driveway -->
+  <rect x="0" y="315" width="640" height="85" fill="url(#lawn)" />
+  <polygon points="275,325 365,325 435,400 205,400" fill="#CBD5E1" />
+  <polygon points="282,325 358,325 418,400 222,400" fill="#E2E8F0" />
+
+  <!-- Main House Body -->
+  <!-- Left Wing -->
+  <rect x="145" y="195" width="145" height="130" fill="#FFF7ED" stroke="#E2E8F0" stroke-width="2" />
+  <rect x="145" y="195" width="145" height="65" fill="#FED7AA" opacity="0.35" />
+  <polygon points="130,198 218,132 302,198" fill="url(#roof)" />
+  <polygon points="145,198 218,142 290,198" fill="#64748B" opacity="0.25" />
+
+  <!-- Right Modern Two-Story Section -->
+  <rect x="275" y="125" width="215" height="200" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  <!-- Brick / Wood Accent Band -->
+  <rect x="275" y="218" width="215" height="16" fill="#D97706" opacity="0.82" />
+  <!-- Upper Roof -->
+  <polygon points="258,130 382,58 506,130" fill="url(#roof)" />
+  <!-- Attic Gable Window -->
+  <circle cx="382" cy="102" r="14" fill="#1E293B" stroke="#E2E8F0" stroke-width="3" />
+  <circle cx="382" cy="102" r="10" fill="url(#warmGlow)" opacity="0.9" />
+
+  <!-- Second Floor Windows -->
+  <rect x="300" y="150" width="68" height="54" rx="4" fill="#1E293B" />
+  <rect x="305" y="155" width="27" height="44" rx="2" fill="#38BDF8" opacity="0.65" />
+  <rect x="336" y="155" width="27" height="44" rx="2" fill="url(#warmGlow)" opacity="0.85" />
+
+  <rect x="394" y="150" width="68" height="54" rx="4" fill="#1E293B" />
+  <rect x="399" y="155" width="27" height="44" rx="2" fill="url(#warmGlow)" opacity="0.85" />
+  <rect x="430" y="155" width="27" height="44" rx="2" fill="#38BDF8" opacity="0.65" />
+
+  <!-- Glass Balcony Rail -->
+  <rect x="292" y="200" width="180" height="20" fill="#93C5FD" fill-opacity="0.4" stroke="#475569" stroke-width="2" />
+
+  <!-- Left Wing Windows -->
+  <rect x="170" y="220" width="90" height="58" rx="4" fill="#1E293B" />
+  <rect x="176" y="226" width="37" height="46" rx="2" fill="url(#warmGlow)" opacity="0.85" />
+  <rect x="217" y="226" width="37" height="46" rx="2" fill="url(#warmGlow)" opacity="0.7" />
+
+  <!-- Main Entrance Porch & Glowing Door -->
+  <rect x="296" y="246" width="62" height="79" rx="3" fill="#334155" />
+  <rect x="304" y="254" width="46" height="71" rx="2" fill="url(#warmGlow)" opacity="0.95" />
+  <rect x="325" y="254" width="4" height="71" fill="#78350F" opacity="0.45" />
+  <!-- Porch Canopy -->
+  <rect x="286" y="236" width="82" height="10" rx="3" fill="#1E293B" />
+
+  <!-- Ground Floor Right Window -->
+  <rect x="386" y="248" width="78" height="58" rx="4" fill="#1E293B" />
+  <rect x="392" y="254" width="31" height="46" rx="2" fill="url(#warmGlow)" opacity="0.85" />
+  <rect x="427" y="254" width="31" height="46" rx="2" fill="url(#warmGlow)" opacity="0.75" />
+
+  <!-- Front Steps & Shrubs -->
+  <rect x="285" y="321" width="84" height="8" rx="2" fill="#94A3B8" />
+  <ellipse cx="165" cy="324" rx="28" ry="15" fill="#15803D" />
+  <ellipse cx="195" cy="326" rx="24" ry="13" fill="#16A34A" />
+  <ellipse cx="252" cy="326" rx="22" ry="12" fill="#15803D" />
+  <ellipse cx="405" cy="326" rx="25" ry="13" fill="#15803D" />
+  <ellipse cx="448" cy="324" rx="30" ry="15" fill="#16A34A" />
+  <ellipse cx="478" cy="326" rx="22" ry="12" fill="#15803D" />
+</svg>
