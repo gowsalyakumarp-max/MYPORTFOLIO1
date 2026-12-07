@@ -19,8 +19,7 @@ export const PROFILE = {
   contactIllustration: '/images/contact-desk.png',
   socials: {
     github: 'https://github.com/gowsalyapranav',
-    linkedin: 'https://linkedin.com/in/gowsalyakumar',
-    youtube: 'https://youtube.com/@gowsalyakumar',
+    linkedin: 'https://www.linkedin.com/in/gowsalya-kumar-b11760454/',
     email: 'mailto:gowsalayakumarp@gmail.com',
   },
 };

@@ -17,7 +17,6 @@ import {
   HandDrawnHeart,
   GitHubSvg,
   LinkedInSvg,
-  YouTubeSvg,
 } from '../components/TechIcons';
 
 export default function ContactPage() {
@@ -229,15 +228,6 @@ export default function ContactPage() {
                 aria-label="LinkedIn"
               >
                 <LinkedInSvg className="w-4 h-4" />
-              </a>
-              <a
-                href={PROFILE.socials.youtube}
-                target="_blank"
-                rel="noreferrer"
-                className="w-9 h-9 rounded-full bg-[#ede9fe] hover:bg-[#6d28d9] text-[#1f1638] hover:text-white flex items-center justify-center transition-colors"
-                aria-label="YouTube"
-              >
-                <YouTubeSvg className="w-4 h-4" />
               </a>
             </div>
           </div>

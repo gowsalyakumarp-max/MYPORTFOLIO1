@@ -17,7 +17,6 @@ import {
   BurstLines,
   GitHubSvg,
   LinkedInSvg,
-  YouTubeSvg,
 } from '../components/TechIcons';
 import ResumeModal from '../components/ResumeModal';
 
@@ -192,11 +191,6 @@ export default function HomePage() {
                   label: 'LinkedIn',
                   href: PROFILE.socials.linkedin,
                   icon: <LinkedInSvg className="w-[18px] h-[18px]" />,
-                },
-                {
-                  label: 'YouTube',
-                  href: PROFILE.socials.youtube,
-                  icon: <YouTubeSvg className="w-[18px] h-[18px]" />,
                 },
                 {
                   label: 'Email',

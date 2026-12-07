@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { PROFILE } from '../data/portfolioData';
-import { GitHubSvg, LinkedInSvg, YouTubeSvg } from './TechIcons';
+import { GitHubSvg, LinkedInSvg } from './TechIcons';
 
 export default function Footer() {
   return (
@@ -54,18 +54,6 @@ export default function Footer() {
               <GitHubSvg className="w-3.5 h-3.5" />
             </span>
             <span className="font-medium">GitHub</span>
-          </a>
-
-          <a
-            href={PROFILE.socials.youtube}
-            target="_blank"
-            rel="noreferrer"
-            className="flex items-center gap-1.5 text-white/90 hover:text-white transition-transform hover:-translate-y-0.5"
-          >
-            <span className="w-5 h-5 rounded-full bg-white text-[#5b21b6] flex items-center justify-center">
-              <YouTubeSvg className="w-3.5 h-3.5" />
-            </span>
-            <span className="font-medium">YouTube</span>
           </a>
         </div>
       </div>
