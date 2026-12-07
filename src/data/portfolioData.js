@@ -119,6 +119,57 @@ export const SKILL_CATEGORIES = [
 
 export const PROJECTS = [
   {
+    id: 'blink-unisex-saloon',
+    title: 'Blink Unisex Saloon',
+    shortDesc: 'Django Python Full Stack Salon & Booking Web App',
+    fullDesc:
+      'A full-stack Django and Python web application for Blink Unisex Saloon, featuring service catalogs, appointment booking, customer inquiry handling, and dynamic backend management.',
+    category: 'Full Stack',
+    image: '/images/project-blink-saloon.png',
+    tech: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript'],
+    highlights: [
+      'Full-stack Django MVT architecture with database-backed views',
+      'Salon services showcase and online appointment workflow',
+      'Live hosted on PythonAnywhere',
+    ],
+    demoUrl: 'https://gowsalyakumar22.pythonanywhere.com/',
+    isNew: true,
+  },
+  {
+    id: 'aruvi-lands',
+    title: 'Aruvi Lands',
+    shortDesc: 'Real Estate & Land Plots Showcase Web Application',
+    fullDesc:
+      'A full-stack Python & Django real estate web platform for Aruvi Lands, presenting residential plots, land listings, project details, and customer contact inquiries.',
+    category: 'Full Stack',
+    image: '/images/project-dreamhaven.svg',
+    tech: ['Python', 'Django', 'HTML5', 'CSS3', 'Responsive UI'],
+    highlights: [
+      'Structured land & property listings with clear details',
+      'Responsive layout with inquiry and contact integration',
+      'Live hosted on PythonAnywhere',
+    ],
+    demoUrl: 'https://gowsalyakumar27.pythonanywhere.com/',
+    isNew: true,
+  },
+  {
+    id: 'dhanalakshmi-enterprises',
+    title: 'Dhanalakshmi Enterprises',
+    shortDesc: 'Business Storefront & Enterprise Web Application',
+    fullDesc:
+      'A full-stack Django & Python business website for Dhanalakshmi Enterprises, showcasing products, company services, and direct customer inquiry management.',
+    category: 'Full Stack',
+    image: '/images/project-dhanalakshmi.png',
+    tech: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript'],
+    highlights: [
+      'Clean enterprise product and service showcase',
+      'Backend-powered inquiry & business details management',
+      'Live hosted on PythonAnywhere',
+    ],
+    demoUrl: 'https://gowsalyakumar26.pythonanywhere.com/',
+    isNew: true,
+  },
+  {
     id: 'freshcart',
     title: 'FreshCart Website',
     shortDesc: 'Fresh Grocery & Deals E-Commerce Website',
@@ -134,7 +185,7 @@ export const PROJECTS = [
     ],
     demoUrl: 'https://gowsalyapranav.github.io/Fresh-cart-website/PROJECT%202/deals.html',
     githubUrl: 'https://github.com/gowsalyapranav/Fresh-cart-website',
-    isNew: true,
+    isNew: false,
   },
   {
     id: 'coffee-shop',

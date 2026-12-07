@@ -93,15 +93,17 @@ export default function ProjectsPage() {
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
 
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1f1638] hover:text-[#6d28d9] transition-colors px-2 py-1"
-              >
-                <GitHubSvg className="w-4 h-4" />
-                <span>GitHub Repo</span>
-              </a>
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1f1638] hover:text-[#6d28d9] transition-colors px-2 py-1"
+                >
+                  <GitHubSvg className="w-4 h-4" />
+                  <span>GitHub Repo</span>
+                </a>
+              )}
             </div>
           </motion.article>
         ))}
