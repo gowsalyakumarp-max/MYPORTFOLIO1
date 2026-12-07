@@ -125,7 +125,7 @@ export const PROJECTS = [
     fullDesc:
       'A full-stack Django and Python web application for Blink Unisex Saloon, featuring service catalogs, appointment booking, customer inquiry handling, and dynamic backend management.',
     category: 'Full Stack',
-    image: '/images/project-blink-saloon.png',
+    image: '/images/project-blink-saloon.jpg',
     tech: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript'],
     highlights: [
       'Full-stack Django MVT architecture with database-backed views',
